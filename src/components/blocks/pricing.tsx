@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 const plans = [
   {
     name: "Basic",
-    monthlyPrice: "120 MT",
+    monthlyPrice: "240 MT",
     yearlyPrice: "85 MT",
     description: "Ideal para uso pessoal ou pequenos testes.",
     features: [
@@ -20,7 +20,7 @@ const plans = [
   },
   {
     name: "Pro",
-    monthlyPrice: "245 MT",
+    monthlyPrice: "500 MT",
     yearlyPrice: "150 MT",
     description: "Perfeito para pequenas empresas e equipas.",
     features: [
@@ -33,7 +33,7 @@ const plans = [
   },
   {
     name: "Enterprise",
-    monthlyPrice: "370 MT",
+    monthlyPrice: "700 MT",
     yearlyPrice: "270 MT",
     description: "Solução completa para empresas de médio e grande porte.",
     features: [

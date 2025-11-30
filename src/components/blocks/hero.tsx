@@ -56,7 +56,7 @@ export const Hero = () => {
 
           <div className="mt-8 flex flex-wrap items-center gap-4 lg:flex-nowrap">
             <Button asChild>
-              <a href="#demo">Ver demonstração</a>
+              <a href="https://app.faturizze.com">Iniciar</a>
             </Button>
             <Button
               variant="outline"
@@ -64,10 +64,10 @@ export const Hero = () => {
               asChild
             >
               <a
-                href="#sobre"
+                href="https://minio.faturizze.com/statics/faturizze.apk"
                 className="max-w-56 truncate text-start md:max-w-none"
               >
-                Saiba mais sobre o sistema
+                Baixar App
                 <ArrowRight className="stroke-3" />
               </a>
             </Button>
