@@ -25,11 +25,10 @@ export function Footer() {
     <footer className="flex flex-col items-center gap-14 pt-28 lg:pt-32">
       <div className="container space-y-3 text-center">
         <h2 className="text-2xl tracking-tight md:text-4xl lg:text-5xl">
-          Experimente gratuitamente por 1 mês
+          Experimente
         </h2>
         <p className="text-muted-foreground mx-auto max-w-xl leading-snug text-balance">
-          Novos utilizadores podem testar o <strong>plano Basic</strong> de forma
-          totalmente gratuita durante 1 mês. Descubra todas as funcionalidades
+          Descubra todas as funcionalidades
           do nosso sistema de gestão e integração de pagamentos.
         </p>
         <div>
