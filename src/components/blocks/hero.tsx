@@ -103,13 +103,15 @@ export const Hero = () => {
         </div>
       </div>
 
-      <div className="mt-12 max-lg:ml-6 max-lg:h-[550px] max-lg:overflow-hidden md:mt-20 lg:container lg:mt-24">
-        <div className="relative h-[793px] w-full">
+      <div className="mt-12 md:mt-20 lg:container lg:mt-24">
+        <div className="relative w-full">
           <Image
             src="/banner.png"
             alt="Painel de monitoramento de SMS e pagamentos automáticos"
-            fill
-            className="rounded-2xl object-cover object-left-top shadow-lg max-lg:rounded-tr-none"
+            width={1920} // Use a largura real da sua imagem
+            height={1080} // Use a altura real da sua imagem
+            className="h-auto w-full rounded-2xl object-contain shadow-lg max-lg:rounded-tr-none"
+            priority
           />
         </div>
       </div>

@@ -1,6 +1,7 @@
 import { Background } from "@/components/background";
 import { FAQ } from "@/components/blocks/faq";
 import { Features } from "@/components/blocks/features";
+import { Invoices } from "@/components/blocks/invoices";
 import { Hero } from "@/components/blocks/hero";
 import { Logos } from "@/components/blocks/logos";
 import { Pricing } from "@/components/blocks/pricing";
@@ -8,15 +9,15 @@ import { Pricing } from "@/components/blocks/pricing";
 export default function Home() {
   return (
     <>
-      <Background className="via-muted to-muted/80">
+      <Background variant="top">
         <Hero />
         <Logos />
         <Features />
         {/* 
         <ResourceAllocation />
         */}
-      </Background>
-      <Background variant="bottom">
+        <Invoices />
+
         <Pricing />
         <FAQ />
       </Background>
